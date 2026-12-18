@@ -1,4 +1,4 @@
-### Erisa SSH keys - Last updated 2026-11-06
+### Erisa SSH keys - Last updated 2026-12-18
 ## https://erisa.uk/keys
 
 # Previously a backup key, now secured by 1Password and in regular use.
@@ -6,8 +6,5 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF6/VkPm1iWNJChJxLyq59WECWuEfP7jbVZcPaEUuh1s
 
 # Termius app, stored in Secure Enclave on iPhone 18 Pro and secured with Face ID
 ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLCQqf2ZXdscEaCBuXXmiAoA0OtrtUe6n5cdxh9IUfQnnMGncMUqHXCohQ/Z8PF4EiuEa1Es2pueOcf/aZwDS0A=
-
-# MacBook Pro, stored in Secure Enclave with https://github.com/maxgoedjen/secretive and protected by Touch ID
-ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHPqAis1/U0SPNVYJ+sWtXyS3jhE4r5cb4mO+2aKtrevUpV/c95e4WPSUXX0fGmgxzLh74W5oI5BUSzhYiOe90g= SSH-Key@secretive.Erisa’s-MacBook-Pro.local
 
 ### End of Erisa SSH keys
